@@ -17,3 +17,22 @@ random = true
 [[display]]
 id = "laptop"
 path = "~/dotfiles/wallpapers/animated/night-city.mp4"
+
+# Zero TV (~/sandbox/phonto/examples/procedural/zero-tv): a click on tape N runs
+# the action `tapeN`, and `label` is the name on the tape. A tape without a
+# command does nothing, and a tape without a label keeps its name from the video.
+[[action]]
+name = "tape1"
+label = "Firefox"
+command = "firefox"
+
+[[action]]
+name = "tape2"
+label = "Terminal"
+command = "ghostty"
+
+# The workspace you are on, for ~/sandbox/phonto/examples/procedural/workspaces.
+[[input]]
+name = "workspace"
+command = "hyprctl activeworkspace -j | jq .id"
+every = 0.2
